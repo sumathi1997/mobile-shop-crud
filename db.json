@@ -1,0 +1,37 @@
+{
+  "Mobileshops": [
+    {
+      "brand": "Samsung",
+      "model": "Galaxcy S24",
+      "ram": "12GB",
+      "storage": "256GB",
+      "price": "89999",
+      "id": "101"
+    },
+    {
+      "id": "102",
+      "brand": "Apple",
+      "model": "iPhone 16",
+      "ram": "8GB",
+      "storage": "128GB",
+      "price": 89900
+    },
+    {
+      "id": "103",
+      "brand": "OnePlus",
+      "model": "OnePlus 13",
+      "ram": "12GB",
+      "storage": "256GB",
+      "price": 69999
+    },
+    {
+      "brand": "Vivo",
+      "model": "v50",
+      "ram": "8GB",
+      "storage": "128GB",
+      "price": "34449",
+      "id": "K0u73YRcpf0"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
